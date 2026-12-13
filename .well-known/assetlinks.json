@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.jardeldasilvaesilva.jardelfocoia",
-        "sha256_cert_fingerprints": ["44:4C:1F:9A:B2:DA:A5:FE:82:3E:C4:3A:78:6A:38:8C:CB:7D:D5:3E:40:5E:74:A6:72:03:E0:21:6A:2A:66:C9"]
+        "sha256_cert_fingerprints": ["C9:5C:9D:B8:59:3B:81:37:F1:E9:8E:0F:B7:E5:4D:49:4A:B1:8B:E8:59:30:06:A2:58:4F:4C:44:4E:9F:A4:F1"]
       }
     }]
